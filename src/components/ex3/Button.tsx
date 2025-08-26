@@ -1,10 +1,9 @@
-import React, { Component } from "react";
-import "./ButtonComponents.css";
-
-export default class ButtonComponents extends Component {
+import { Component } from 'react'
+import "./style.css"
+export default class Button extends Component {
   render() {
     return (
-      <div className="btn-components">
+      <div>
         <button className="primary">Primary</button>
         <button className="secondary">Secondary</button>
         <button className="success">Success</button>
@@ -12,10 +11,9 @@ export default class ButtonComponents extends Component {
         <button className="danger">Danger</button>
         <button className="info">Info</button>
         <button className="light">Light</button>
-        <button>
-          <a href="">Link</a>
-        </button>
+        <button className="dark">Dark</button>
+        <button className="link">Link</button>
       </div>
-    );
+    )
   }
 }

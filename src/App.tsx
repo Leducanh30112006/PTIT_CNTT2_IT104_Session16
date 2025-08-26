@@ -1,23 +1,21 @@
-// import ButtonComponents from "./components/ButtonComponents/ButtonComponents";
-// import ClickCounter from "./components/ClickCounter";
-// import LoginStatus from "./components/LoginStatus";
-// import ShoppingCart from "./components/ShoppingCart";
-// import SubjectList from "./components/SubjectList";
-// import ThemeSwitcher from "./components/ThemeSwitcher";
-// import UserForm from "./components/UserForm";
-// import Pagination from "./components/Pagination";
+// import Ex1 from "./components/ex1/SubjectList";
+// import Ex2 from "./components/ex2/LoginStatus";
+// import Ex3 from "./components/ex3/Button";
+// import Ex4 from "./components/ex4/ClickCounter";
+// import Ex5 from "./components/ex5/Validate";
+// import Ex6 from "./components/ex6/ChangeTheme";
+// import Ex7 from "./components/ex7/ShoppingCart";
 
 function App() {
   return (
     <>
-      {/* <Pagination /> */}
-      {/* <SubjectList/>
-      <LoginStatus/>
-      <ButtonComponents/>
-      <ClickCounter/>
-      <UserForm/>
-      <ThemeSwitcher/>
-      <ShoppingCart/> */}
+      {/* <Ex1/>
+      <Ex2/>
+      <Ex3/>
+      <Ex4/>
+      <Ex5/> */}
+      {/* <Ex6/> */}
+      {/* <Ex7/> */}
     </>
   );
 }

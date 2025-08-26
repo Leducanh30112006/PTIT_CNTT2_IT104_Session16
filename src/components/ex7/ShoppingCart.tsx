@@ -1,9 +1,7 @@
 import { Component } from "react";
-import "./ShoppingCart.css"
+import "./style.css";
 import Cart from "./../../assets/images/shopping-cart.png";
-
 interface Phone {
-
   id: number;
   name: string;
   price: number;
@@ -79,8 +77,8 @@ export default class ShoppingCart extends Component<object, Display> {
       );
     };
     const hanbleCart = (e: React.MouseEvent<HTMLButtonElement>) => {
-        const index: number = Number(e.currentTarget.getAttribute("data-id"));
-        this.setState({buying: [...this.state.buying, this.state.list[index]]});
+      const index: number = Number(e.currentTarget.getAttribute("data-id"));
+      this.setState({ buying: [...this.state.buying, this.state.list[index]] });
     };
     return (
       <>
@@ -108,7 +106,9 @@ export default class ShoppingCart extends Component<object, Display> {
                   </div>
                   <div>Điện thoại {phone.name}</div>
                   <div>
-                    <button>+</button> {phone.quantity != 0 ? phone.quantity : 0} <button>-</button>
+                    <button>+</button>{" "}
+                    {phone.quantity != 0 ? phone.quantity : 0}{" "}
+                    <button>-</button>
                   </div>
                 </div>
               ))}
@@ -125,7 +125,12 @@ export default class ShoppingCart extends Component<object, Display> {
                 </div>
                 <div>Điện thoại {phone.name}</div>
                 <div>{phone.price} đ</div>
-                <button data-id={this.state.list.findIndex(list => list.id === phone.id)} onClick={hanbleCart}>
+                <button
+                  data-id={this.state.list.findIndex(
+                    (list) => list.id === phone.id
+                  )}
+                  onClick={hanbleCart}
+                >
                   <img src={Cart} alt="img" width="20px" height="20px" /> Thêm
                   vào giỏ hàng
                 </button>
